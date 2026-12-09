@@ -92,22 +92,3 @@
 # for i, book in enumerate(reading_list):
 #     print(f"  {i}: {book}")
 
-
-
-import random
-
-
-def draw_colored_matrix(size=50):
-    # ANSI коды цветов
-    colors = ["\033[91m", "\033[92m", "\033[93m", "\033[94m", "\033[95m", "\033[96m"]
-    reset = "\033[0m"
-
-    for i in range(size):
-        for j in range(size):
-            num = random.randint(0, 9)
-            color = random.choice(colors)
-            print(f"{color}{num}{reset}", end=" ")
-        print()
-
-
-draw_colored_matrix(70)
